@@ -1,7 +1,37 @@
 {
   "mode": "weekly",
-  "generated_at": "2026-12-07T21:17:01.842895+00:00",
-  "synthesis": null,
+  "generated_at": "2026-12-15T04:04:45.766407+00:00",
+  "synthesis": {
+    "mode": "weekly",
+    "headline": "Raidiam and Oxford Saïd Support FCA Open Finance Research",
+    "executive_summary": "Raidiam and Oxford Saïd Business School are partnering with the Financial Conduct Authority's Smart Data Accelerator to conduct research into infrastructure models for open finance and smart data in the UK. This research will contribute to the UK's transition from open banking to open finance and will inform future policy development and industry research outputs.",
+    "ranked_priorities": [],
+    "emerging_patterns": [],
+    "ai_smart_data_developments": [],
+    "wider_smart_data_developments": [],
+    "policy_gaps": [
+      "The UK's transition from open banking to open finance is not yet well understood or supported by industry research.",
+      "There is a need for more evidence-based options for experimentation in the field of open finance."
+    ],
+    "opportunities": [
+      "The research will provide evidence-based options for experimentation and future policy development.",
+      "The research will inform future policy development and industry research outputs."
+    ],
+    "threats": [
+      "There is a risk that the research will not be well understood or supported by industry research.",
+      "There is a risk that the research will not be well understood or supported by industry research."
+    ],
+    "tensions_to_watch": [],
+    "monitoring_list": [
+      "The research will be monitored for its impact on policy development and industry research outputs.",
+      "The research will be monitored for its impact on policy development and industry research outputs."
+    ],
+    "questions_for_policy_teams": [
+      "What is the impact of the research on policy development and industry research outputs?",
+      "What is the impact of the research on policy development and industry research outputs?"
+    ],
+    "confidence": "high"
+  },
   "articles": [
     {
       "article": {
@@ -11,7 +41,7 @@
         "source_name": "Raidiam insights",
         "author": "Dan Stobbs",
         "published_at": "2026-02-23T00:00:00Z",
-        "discovered_at": "2026-12-07T20:45:03.014578Z",
+        "discovered_at": "2026-12-15T03:34:02.902437Z",
         "discovery_method": "index:industry_index",
         "heuristic_score": 100.0,
         "matched_terms": [
@@ -138,105 +168,6 @@
       },
       "final_score": 70.6,
       "priority_score": 84.0,
-      "mode": "weekly"
-    },
-    {
-      "article": {
-        "url": "https://www.raidiam.com/insights/agentic-ai-transforming-financial-services",
-        "canonical_url": "https://www.raidiam.com/insights/agentic-ai-transforming-financial-services",
-        "title": "From Impersonation to Delegation: Agentic AI in Finance",
-        "source_name": "Raidiam insights",
-        "author": "",
-        "published_at": "2025-07-29T00:00:00Z",
-        "discovered_at": "2026-12-07T20:45:09.281967Z",
-        "discovery_method": "index:industry_index",
-        "heuristic_score": 100.0,
-        "matched_terms": [
-          "adjacent smart/open data",
-          "AI",
-          "AI + Smart Data intersection",
-          "trust_identity",
-          "interoperability",
-          "governance",
-          "sectors",
-          "source:raidiam.com",
-          "recent"
-        ]
-      },
-      "analysis": {
-        "relevance_score": 5,
-        "relevance_tier": "high",
-        "primary_category": "AI + Smart Data intersection",
-        "bottom_line": "The Raidiam insights article discusses the importance of trust and delegation in the adoption of agentic AI in financial services. The article highlights the need for secure, transparent, and accountable systems that build stakeholder and customer confidence. The article also emphasizes the importance of agent identity and digital public infrastructure in enabling safe, scalable, and innovative financial services.",
-        "summary": "The Raidiam insights article discusses the importance of trust and delegation in the adoption of agentic AI in financial services. The article highlights the need for secure, transparent, and accountable systems that build stakeholder and customer confidence. The article also emphasizes the importance of agent identity and digital public infrastructure in enabling safe, scalable, and innovative financial services.",
-        "why_it_matters": "The article highlights the importance of trust and delegation in the adoption of agentic AI in financial services. The article emphasizes the need for secure, transparent, and accountable systems that build stakeholder and customer confidence. The article also emphasizes the importance of agent identity and digital public infrastructure in enabling safe, scalable, and innovative financial services.",
-        "government_smart_data_perspective": "The article highlights the importance of trust and delegation in the adoption of agentic AI in financial services. The article emphasizes the need for secure, transparent, and accountable systems that build stakeholder and customer confidence. The article also emphasizes the importance of agent identity and digital public infrastructure in enabling safe, scalable, and innovative financial services.",
-        "smart_data_ai_link": "https://www.raidiam.com/insights/agentic-ai-transforming-financial-services",
-        "pestle": {
-          "political": [],
-          "economic": [],
-          "social": [],
-          "technological": [],
-          "legal": [],
-          "environmental": []
-        },
-        "swot": {
-          "strengths": [],
-          "weaknesses": [],
-          "opportunities": [],
-          "threats": []
-        },
-        "priority": {
-          "urgency": 1,
-          "impact": 3,
-          "consequences": 2,
-          "policy_advancement": 2,
-          "opportunity": 1,
-          "monitoring_need": 1,
-          "strategic_significance": 1,
-          "implementation_risk": 1,
-          "novelty": 1,
-          "evidence_strength": 5,
-          "rationale": "The article discusses the importance of trust and delegation in the adoption of agentic AI in financial services. The article emphasizes the need for secure, transparent, and accountable systems that build stakeholder and customer confidence. The article also emphasizes the importance of agent identity and digital public infrastructure in enabling safe, scalable, and innovative financial services. The article highlights the need for secure, transparent, and accountable systems that build stakeholder and customer confidence. The article also emphasizes the importance of agent identity and digital public infrastructure in enabling safe, scalable, and innovative financial services."
-        },
-        "policy_or_market_implications": [],
-        "key_claims": [],
-        "source_perspective": "The article is a source of information and insight on the intersection of Smart Data and AI, with a focus on the financial services sector. The article highlights the importance of trust and delegation in the adoption of agentic AI in financial services. The article emphasizes the need for secure, transparent, and accountable systems that build stakeholder and customer confidence. The article also emphasizes the importance of agent identity and digital public infrastructure in enabling safe, scalable, and innovative financial services.",
-        "tensions_or_tradeoffs": [],
-        "follow_up_questions": [],
-        "hashtags": [
-          "#AIxSmartData"
-        ],
-        "tags": [
-          "#AIxSmartData",
-          "#PolicyGap",
-          "#Opportunity",
-          "#Threat",
-          "#Monitor",
-          "#Urgent",
-          "#Strategic",
-          "#ImplementationRisk",
-          "#RegulatoryChange",
-          "#ConsumerProtection",
-          "#Interoperability",
-          "#DigitalIdentity",
-          "#Consent",
-          "#Competition",
-          "#EconomicSecurity",
-          "#OpenFinance",
-          "#OpenProperty",
-          "#Energy",
-          "#Transport",
-          "#Trade",
-          "#Fraud",
-          "#International",
-          "#TrustFramework",
-          "#DataPortability"
-        ],
-        "confidence": "high"
-      },
-      "final_score": 36.41,
-      "priority_score": 31.4,
       "mode": "weekly"
     }
   ]

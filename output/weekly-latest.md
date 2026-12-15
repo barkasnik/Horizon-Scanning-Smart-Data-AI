@@ -1,8 +1,36 @@
 # Smart Data & AI Radar — Weekly Briefing
 
-Generated: **2026-12-07 21:17 UTC**
+Generated: **2026-12-15 04:04 UTC**
 
 > Analytical lens: UK Government / Smart Data programme. Sources are monitored for insight, not endorsement. Facts, source viewpoints and radar analysis are kept distinct.
+
+## What matters in this period
+
+### Raidiam and Oxford Saïd Support FCA Open Finance Research
+
+Raidiam and Oxford Saïd Business School are partnering with the Financial Conduct Authority's Smart Data Accelerator to conduct research into infrastructure models for open finance and smart data in the UK. This research will contribute to the UK's transition from open banking to open finance and will inform future policy development and industry research outputs.
+
+**Policy gaps:**
+- The UK's transition from open banking to open finance is not yet well understood or supported by industry research.
+- There is a need for more evidence-based options for experimentation in the field of open finance.
+
+**Opportunities:**
+- The research will provide evidence-based options for experimentation and future policy development.
+- The research will inform future policy development and industry research outputs.
+
+**Threats:**
+- There is a risk that the research will not be well understood or supported by industry research.
+- There is a risk that the research will not be well understood or supported by industry research.
+
+**Monitoring list:**
+- The research will be monitored for its impact on policy development and industry research outputs.
+- The research will be monitored for its impact on policy development and industry research outputs.
+
+**Questions for policy teams:**
+- What is the impact of the research on policy development and industry research outputs?
+- What is the impact of the research on policy development and industry research outputs?
+
+---
 
 ## 1. [Raidiam and Oxford Saïd Support FCA Open Finance Research](https://www.raidiam.com/insights/raidiam-oxford-said-support-fca-smart-data-accelerator-open-finance-research)
 
@@ -70,34 +98,6 @@ Urgency **1** · Impact **5** · Consequences **5** · Policy advancement **5** 
 - What are the key findings of the research and how will they inform future policy development and industry research outputs?
 
 **Hashtags:** #AIxSmartData #Opportunity #Monitor #Strategic #ImplementationRisk #Threat
-
-**Confidence:** high
-
----
-
-## 2. [From Impersonation to Delegation: Agentic AI in Finance](https://www.raidiam.com/insights/agentic-ai-transforming-financial-services)
-
-**Overall rank:** 36.4/100 · **Policy priority:** 31.4/100 · **Relevance:** 5/100 · **Tier:** high
-
-**Source:** Raidiam insights · **Published:** 2025-07-29
-
-**Bottom line:** The Raidiam insights article discusses the importance of trust and delegation in the adoption of agentic AI in financial services. The article highlights the need for secure, transparent, and accountable systems that build stakeholder and customer confidence. The article also emphasizes the importance of agent identity and digital public infrastructure in enabling safe, scalable, and innovative financial services.
-
-**What happened:** The Raidiam insights article discusses the importance of trust and delegation in the adoption of agentic AI in financial services. The article highlights the need for secure, transparent, and accountable systems that build stakeholder and customer confidence. The article also emphasizes the importance of agent identity and digital public infrastructure in enabling safe, scalable, and innovative financial services.
-
-**Why it matters for Government Smart Data:** The article highlights the importance of trust and delegation in the adoption of agentic AI in financial services. The article emphasizes the need for secure, transparent, and accountable systems that build stakeholder and customer confidence. The article also emphasizes the importance of agent identity and digital public infrastructure in enabling safe, scalable, and innovative financial services.
-
-**AI / Smart Data connection:** https://www.raidiam.com/insights/agentic-ai-transforming-financial-services
-
-**Source perspective:** The article is a source of information and insight on the intersection of Smart Data and AI, with a focus on the financial services sector. The article highlights the importance of trust and delegation in the adoption of agentic AI in financial services. The article emphasizes the need for secure, transparent, and accountable systems that build stakeholder and customer confidence. The article also emphasizes the importance of agent identity and digital public infrastructure in enabling safe, scalable, and innovative financial services.
-
-**Priority rationale:** The article discusses the importance of trust and delegation in the adoption of agentic AI in financial services. The article emphasizes the need for secure, transparent, and accountable systems that build stakeholder and customer confidence. The article also emphasizes the importance of agent identity and digital public infrastructure in enabling safe, scalable, and innovative financial services. The article highlights the need for secure, transparent, and accountable systems that build stakeholder and customer confidence. The article also emphasizes the importance of agent identity and digital public infrastructure in enabling safe, scalable, and innovative financial services.
-
-**Priority signals (1–5):**
-
-Urgency **1** · Impact **3** · Consequences **2** · Policy advancement **2** · Opportunity **1** · Monitoring **1** · Strategic significance **1** · Implementation risk **1** · Novelty **1** · Evidence **5**
-
-**Hashtags:** #AIxSmartData
 
 **Confidence:** high
 
