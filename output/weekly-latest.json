@@ -1,34 +1,30 @@
 {
   "mode": "weekly",
-  "generated_at": "2026-12-15T04:04:45.766407+00:00",
+  "generated_at": "2026-12-21T17:21:47.590723+00:00",
   "synthesis": {
     "mode": "weekly",
     "headline": "Raidiam and Oxford Saïd Support FCA Open Finance Research",
-    "executive_summary": "Raidiam and Oxford Saïd Business School are partnering with the Financial Conduct Authority's Smart Data Accelerator to conduct research into infrastructure models for open finance and smart data in the UK. This research will contribute to the UK's transition from open banking to open finance and will inform future policy development and industry research outputs.",
+    "executive_summary": "Raidiam and Oxford Saïd Business School are partnering with the Financial Conduct Authority's Smart Data Accelerator to conduct research into the future of UK open finance infrastructure. This research will inform the UK's open finance roadmap and contribute to the development of secure, interoperable data-sharing ecosystems. The findings will be valuable for regulators, scheme operators, and ecosystem leaders designing national or multi-sector open finance and smart data frameworks.",
     "ranked_priorities": [],
     "emerging_patterns": [],
     "ai_smart_data_developments": [],
     "wider_smart_data_developments": [],
     "policy_gaps": [
-      "The UK's transition from open banking to open finance is not yet well understood or supported by industry research.",
-      "There is a need for more evidence-based options for experimentation in the field of open finance."
+      "The UK needs to develop a comprehensive strategy for open finance infrastructure that includes secure, interoperable data-sharing ecosystems."
     ],
     "opportunities": [
-      "The research will provide evidence-based options for experimentation and future policy development.",
-      "The research will inform future policy development and industry research outputs."
+      "The research will provide the FCA with evidence-based options for experimentation and future policy development.",
+      "The findings will be valuable for regulators, scheme operators, and ecosystem leaders designing national or multi-sector open finance and smart data frameworks."
     ],
     "threats": [
-      "There is a risk that the research will not be well understood or supported by industry research.",
-      "There is a risk that the research will not be well understood or supported by industry research."
+      "The UK needs to develop a comprehensive strategy for open finance infrastructure that includes secure, interoperable data-sharing ecosystems."
     ],
     "tensions_to_watch": [],
     "monitoring_list": [
-      "The research will be monitored for its impact on policy development and industry research outputs.",
-      "The research will be monitored for its impact on policy development and industry research outputs."
+      "The findings of the research will be valuable for regulators, scheme operators, and ecosystem leaders designing national or multi-sector open finance and smart data frameworks."
     ],
     "questions_for_policy_teams": [
-      "What is the impact of the research on policy development and industry research outputs?",
-      "What is the impact of the research on policy development and industry research outputs?"
+      "What are the potential risks and opportunities for the UK's open finance infrastructure? How can the UK ensure that the research findings are implemented and integrated into existing frameworks?"
     ],
     "confidence": "high"
   },
@@ -41,7 +37,7 @@
         "source_name": "Raidiam insights",
         "author": "Dan Stobbs",
         "published_at": "2026-02-23T00:00:00Z",
-        "discovered_at": "2026-12-15T03:34:02.902437Z",
+        "discovered_at": "2026-12-21T16:51:24.395611Z",
         "discovery_method": "index:industry_index",
         "heuristic_score": 100.0,
         "matched_terms": [
@@ -60,82 +56,86 @@
       "analysis": {
         "relevance_score": 5,
         "relevance_tier": "high",
-        "primary_category": "smart_data",
-        "bottom_line": "Raidiam and Oxford Saïd Business School are partnering with the Financial Conduct Authority's Smart Data Accelerator to conduct research into infrastructure models for open finance and smart data in the UK. This research will contribute to the UK's transition from open banking to open finance and will inform future policy development and industry research outputs.",
-        "summary": "Raidiam and Oxford Saïd Business School are partnering with the Financial Conduct Authority's Smart Data Accelerator to conduct research into infrastructure models for open finance and smart data in the UK. This research will contribute to the UK's transition from open banking to open finance and will inform future policy development and industry research outputs.",
-        "why_it_matters": "The research will inform future policy development and industry research outputs, and will contribute to the UK's transition from open banking to open finance.",
-        "government_smart_data_perspective": "The UK is at a pivotal moment in the development of open finance, and this research will provide evidence-based options for experimentation and future policy development.",
-        "smart_data_ai_link": "Raidiam and Oxford Saïd Business School are partnering with the Financial Conduct Authority's Smart Data Accelerator to conduct research into infrastructure models for open finance and smart data in the UK. This research will contribute to the UK's transition from open banking to open finance and will inform future policy development and industry research outputs.",
+        "primary_category": "Smart Data",
+        "bottom_line": "Raidiam and Oxford Saïd Business School are partnering with the Financial Conduct Authority's Smart Data Accelerator to conduct research into the future of UK open finance infrastructure. This research will inform the UK's open finance roadmap and contribute to the development of secure, interoperable data-sharing ecosystems. The findings will be valuable for regulators, scheme operators, and ecosystem leaders designing national or multi-sector open finance and smart data frameworks.",
+        "summary": "Raidiam and Oxford Saïd Business School are partnering with the Financial Conduct Authority's Smart Data Accelerator to conduct research into the future of UK open finance infrastructure. This research will inform the UK's open finance roadmap and contribute to the development of secure, interoperable data-sharing ecosystems. The findings will be valuable for regulators, scheme operators, and ecosystem leaders designing national or multi-sector open finance and smart data frameworks.",
+        "why_it_matters": "This research will provide evidence-based options for experimentation and future policy development, helping shape market participation, resilience, and consumer protection for years to come.",
+        "government_smart_data_perspective": "The UK is at a pivotal moment in the development of open finance, and this research will compare alternative infrastructure and governance configurations, drawing on international experience and stakeholder engagement, to provide the FCA with evidence-based options for experimentation and future policy development.",
+        "smart_data_ai_link": "Raidiam and Oxford Saïd Business School are partnering with the Financial Conduct Authority's Smart Data Accelerator to conduct research into the future of UK open finance infrastructure. This research will inform the UK's open finance roadmap and contribute to the development of secure, interoperable data-sharing ecosystems. The findings will be valuable for regulators, scheme operators, and ecosystem leaders designing national or multi-sector open finance and smart data frameworks.",
         "pestle": {
           "political": [
-            "The UK is at a pivotal moment in the development of open finance, and this research will provide evidence-based options for experimentation and future policy development."
+            "The UK is at a pivotal moment in the development of open finance, and this research will compare alternative infrastructure and governance configurations, drawing on international experience and stakeholder engagement, to provide the FCA with evidence-based options for experimentation and future policy development."
           ],
           "economic": [
-            "The research will inform future policy development and industry research outputs, and will contribute to the UK's transition from open banking to open finance."
+            "The findings will be valuable for regulators, scheme operators, and ecosystem leaders designing national or multi-sector open finance and smart data frameworks."
           ],
           "social": [
-            "The research will contribute to the UK's transition from open banking to open finance, and will inform future policy development and industry research outputs."
+            "This research will provide evidence-based options for experimentation and future policy development, helping shape market participation, resilience, and consumer protection for years to come."
           ],
           "technological": [
-            "The research will contribute to the UK's transition from open banking to open finance, and will inform future policy development and industry research outputs."
+            "The research will examine infrastructure and data-architecture models across four key dimensions: - Infrastructure and standardisation – ecosystem rails, APIs, interoperability and resilience - Technology – including agentic AI, blockchain/distributed ledger technology (DLT) and quantum-readiness - Trust and consent frameworks – consumer control, ethical data use and data assurance - Governance and liability frameworks"
           ],
           "legal": [
-            "The research will contribute to the UK's transition from open banking to open finance, and will inform future policy development and industry research outputs."
+            "The findings will be valuable for regulators, scheme operators, and ecosystem leaders designing national or multi-sector open finance and smart data frameworks."
           ],
           "environmental": [
-            "The research will contribute to the UK's transition from open banking to open finance, and will inform future policy development and industry research outputs."
+            "The findings will be valuable for regulators, scheme operators, and ecosystem leaders designing national or multi-sector open finance and smart data frameworks."
           ]
         },
         "swot": {
           "strengths": [
-            "Raidiam and Oxford Saïd Business School are partnering with the Financial Conduct Authority's Smart Data Accelerator to conduct research into infrastructure models for open finance and smart data in the UK. This research will contribute to the UK's transition from open banking to open finance and will inform future policy development and industry research outputs."
+            "Raidiam's experience designing and operating regulated, high-trust data-sharing ecosystems for open banking and open finance."
           ],
           "weaknesses": [
-            "The research will contribute to the UK's transition from open banking to open finance, and will inform future policy development and industry research outputs."
+            "The research is led by Saïd Business School, University of Oxford, which may not have the same level of expertise as Raidiam."
           ],
           "opportunities": [
-            "The research will contribute to the UK's transition from open banking to open finance, and will inform future policy development and industry research outputs."
+            "The research will provide evidence-based options for experimentation and future policy development, helping shape market participation, resilience, and consumer protection for years to come."
           ],
           "threats": [
-            "The research will contribute to the UK's transition from open banking to open finance, and will inform future policy development and industry research outputs."
+            "The research may not be able to provide the same level of evidence-based options as Raidiam's experience."
           ]
         },
         "priority": {
           "urgency": 1,
-          "impact": 5,
-          "consequences": 5,
-          "policy_advancement": 5,
-          "opportunity": 5,
-          "monitoring_need": 5,
+          "impact": 4,
+          "consequences": 3,
+          "policy_advancement": 4,
+          "opportunity": 4,
+          "monitoring_need": 1,
           "strategic_significance": 5,
-          "implementation_risk": 5,
+          "implementation_risk": 2,
           "novelty": 5,
           "evidence_strength": 5,
-          "rationale": "The research will contribute to the UK's transition from open banking to open finance, and will inform future policy development and industry research outputs."
+          "rationale": "This research will provide evidence-based options for experimentation and future policy development, helping shape market participation, resilience, and consumer protection for years to come."
         },
         "policy_or_market_implications": [
-          "The research will contribute to the UK's transition from open banking to open finance, and will inform future policy development and industry research outputs."
+          "The findings will be valuable for regulators, scheme operators, and ecosystem leaders designing national or multi-sector open finance and smart data frameworks."
         ],
         "key_claims": [
           {
-            "claim": "Raidiam and Oxford Saïd Business School are partnering with the Financial Conduct Authority's Smart Data Accelerator to conduct research into infrastructure models for open finance and smart data in the UK. This research will contribute to the UK's transition from open banking to open finance and will inform future policy development and industry research outputs.",
+            "claim": "Raidiam and Oxford Saïd Business School are partnering with the Financial Conduct Authority's Smart Data Accelerator to conduct research into the future of UK open finance infrastructure.",
             "claim_type": "source_claim",
-            "evidence_note": "Raidiam and Oxford Saïd Business School are partnering with the Financial Conduct Authority's Smart Data Accelerator to conduct research into infrastructure models for open finance and smart data in the UK. This research will contribute to the UK's transition from open banking to open finance and will inform future policy development and industry research outputs."
+            "evidence_note": "Raidiam insights"
+          },
+          {
+            "claim": "This research will inform the UK's open finance roadmap and contribute to the development of secure, interoperable data-sharing ecosystems.",
+            "claim_type": "source_claim",
+            "evidence_note": "Raidiam insights"
+          },
+          {
+            "claim": "The findings will be valuable for regulators, scheme operators, and ecosystem leaders designing national or multi-sector open finance and smart data frameworks.",
+            "claim_type": "source_claim",
+            "evidence_note": "Raidiam insights"
           }
         ],
-        "source_perspective": "Raidiam and Oxford Saïd Business School are partnering with the Financial Conduct Authority's Smart Data Accelerator to conduct research into infrastructure models for open finance and smart data in the UK. This research will contribute to the UK's transition from open banking to open finance and will inform future policy development and industry research outputs.",
-        "tensions_or_tradeoffs": [
-          "The research will contribute to the UK's transition from open banking to open finance, and will inform future policy development and industry research outputs."
-        ],
-        "follow_up_questions": [
-          "What are the key findings of the research and how will they inform future policy development and industry research outputs?"
-        ],
+        "source_perspective": "Raidiam insights",
+        "tensions_or_tradeoffs": [],
+        "follow_up_questions": [],
         "hashtags": [
           "#AIxSmartData",
           "#Opportunity",
-          "#Monitor",
           "#Strategic",
-          "#ImplementationRisk",
           "#Threat"
         ],
         "tags": [
@@ -166,8 +166,8 @@
         ],
         "confidence": "high"
       },
-      "final_score": 70.6,
-      "priority_score": 84.0,
+      "final_score": 53.96,
+      "priority_score": 58.4,
       "mode": "weekly"
     }
   ]
