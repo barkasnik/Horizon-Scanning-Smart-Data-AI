@@ -1,6 +1,6 @@
 # Smart Data & AI Radar — Weekly Briefing
 
-Generated: **2026-12-21 17:21 UTC**
+Generated: **2026-12-28 18:14 UTC**
 
 > Analytical lens: UK Government / Smart Data programme. Sources are monitored for insight, not endorsement. Facts, source viewpoints and radar analysis are kept distinct.
 
